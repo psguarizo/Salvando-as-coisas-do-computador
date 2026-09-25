@@ -1,0 +1,32 @@
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+
+    background-color: chartreuse;
+
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+}
+
+.produto {
+    width: 150px;
+    height: 150px;
+
+    border: 1px solid #000;
+
+    background-color: orange;
+
+    padding: 20px;
+}
